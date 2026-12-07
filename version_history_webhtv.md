@@ -1,3 +1,22 @@
+### WebHomeTV [webhtv_dev] - 更新于 2026-12-07 05:07
+- **原始版本**: 5.6.0
+- **编译版本**: 261207-08-webhtv_dev
+- **提交哈希**: [9127a34](https://github.com/IsayIsee/webhtv/commit/9127a34135d51585e78983c281fdd9ce5b24805e)
+
+**详细日志/Changelog**:
+
+```
+26/12/07 chore(git): ignore .cxx build cache and CLAUDE.md
+26/12/07 build(gradle): enable tooling API parallel sync for Gradle 9.4+
+26/12/07 Merge remote-tracking branch 'origin/main' into webhtv_dev
+26/12/07 ci(sync): fail the job on unresolved merge conflicts
+26/12/06 Merge pull request #163 from yyyyy114514/fix/safe-cache-preserve-userdata
+26/12/05 fix(cache): whitelist safe cache cleanup and protect history/keep on config delete
+
+```
+
+---
+
 ### WebHomeTV [webhtv_dev] - 更新于 2026-10-07 09:21
 - **原始版本**: 5.6.0
 - **编译版本**: 261007-08-webhtv_dev

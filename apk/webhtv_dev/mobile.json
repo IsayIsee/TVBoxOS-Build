@@ -1,17 +1,17 @@
 {
-  "code": 26100708,
-  "name": "261007-08-webhtv_dev",
-  "desc": "* 版本: 5.6.0 → 261007-08-webhtv_dev\n* 26/10/07 Merge remote-tracking branch 'origin/main' into webhtv_dev\n* 26/10/07 fix(mobile): inset live player below the status bar",
+  "code": 26120708,
+  "name": "261207-08-webhtv_dev",
+  "desc": "* 版本: 5.6.0 → 261207-08-webhtv_dev\n* 26/12/07 chore(git): ignore .cxx build cache and CLAUDE.md\n* 26/12/07 build(gradle): enable tooling API parallel sync for Gradle 9.4+\n* 26/12/07 Merge remote-tracking branch 'origin/main' into webhtv_dev\n* 26/12/07 ci(sync): fail the job on unresolved merge conflicts\n* 26/12/06 Merge pull request #163 from yyyyy114514/fix/safe-cache-preserve-userdata\n* 26/12/05 fix(cache): whitelist safe cache cleanup and protect history/keep on config delete",
   "urls": {
-    "armeabi_v7a": "https://github.com/IsayIsee/TVBoxOS-Build/releases/download/261007-08/TVBox_fish2018_261007-08_mobile-armeabi_v7a.apk",
-    "arm64_v8a": "https://github.com/IsayIsee/TVBoxOS-Build/releases/download/261007-08/TVBox_fish2018_261007-08_mobile-arm64_v8a.apk"
+    "arm64_v8a": "https://github.com/IsayIsee/TVBoxOS-Build/releases/download/261207-08/TVBox_fish2018_261207-08_mobile-arm64_v8a.apk",
+    "armeabi_v7a": "https://github.com/IsayIsee/TVBoxOS-Build/releases/download/261207-08/TVBox_fish2018_261207-08_mobile-armeabi_v7a.apk"
   },
   "sizes": {
-    "armeabi_v7a": 117142280,
-    "arm64_v8a": 139326907
+    "arm64_v8a": 139326891,
+    "armeabi_v7a": 117142299
   },
   "sha256s": {
-    "armeabi_v7a": "021f2d8110a65b894739438ed15834186d18210356b03656ac361b202c9b7504",
-    "arm64_v8a": "64a4819374369ccc1c7ef4b065c5fa54d5030b736bb9b1cafea45ac98d2d1316"
+    "arm64_v8a": "26af2b743166707fb7bb13963482bc50c8ca8492c008459871d3bd7c9c06e46b",
+    "armeabi_v7a": "ef409fd1f29bfb7c856a766873e2e1d7bfc51734501e0bc4469e80ee126db71b"
   }
 }
