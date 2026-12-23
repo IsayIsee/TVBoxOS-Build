@@ -1,17 +1,17 @@
 {
-  "code": 26120708,
-  "name": "261207-08-webhtv_dev",
-  "desc": "* 版本: 5.6.0 → 261207-08-webhtv_dev\n* 26/12/07 chore(git): ignore .cxx build cache and CLAUDE.md\n* 26/12/07 build(gradle): enable tooling API parallel sync for Gradle 9.4+\n* 26/12/07 Merge remote-tracking branch 'origin/main' into webhtv_dev\n* 26/12/07 ci(sync): fail the job on unresolved merge conflicts\n* 26/12/06 Merge pull request #163 from yyyyy114514/fix/safe-cache-preserve-userdata\n* 26/12/05 fix(cache): whitelist safe cache cleanup and protect history/keep on config delete",
+  "code": 26122308,
+  "name": "261223-08-webhtv_dev",
+  "desc": "* 版本: 5.6.0 → 261223-08-webhtv_dev\n* 26/12/23 Merge remote-tracking branch 'origin/main' into webhtv_dev\n* 26/12/23 fix(leanback): serialize Source ownership, prevent RecyclerSafe drops and harden PR #162 fixes (#162)\n* 26/12/22 Merge PR #162 by @yyyyy114514: RecyclerSafe, player/suggest race guards and speed boost\n* 26/12/22 Merge PR #164 by @yyyyy114514: startup configuration and verified JAR caching\n* 26/12/22 fix(startup): serialize active config writes, join initial loads and isolate refreshed spiders (#164)\n* 26/12/06 perf(startup): add MD5/CRC-verified JAR cache, schema-validated config generation, and exit lifecycle guards\n* 26/12/06 fix(leanback): prevent RecyclerView layout crashes, close player/suggest race windows, fix speed boost",
   "urls": {
-    "armeabi_v7a": "https://github.com/IsayIsee/TVBoxOS-Build/releases/download/261207-08/TVBox_fish2018_261207-08_leanback-armeabi_v7a.apk",
-    "arm64_v8a": "https://github.com/IsayIsee/TVBoxOS-Build/releases/download/261207-08/TVBox_fish2018_261207-08_leanback-arm64_v8a.apk"
+    "arm64_v8a": "https://github.com/IsayIsee/TVBoxOS-Build/releases/download/261223-08/TVBox_fish2018_261223-08_leanback-arm64_v8a.apk",
+    "armeabi_v7a": "https://github.com/IsayIsee/TVBoxOS-Build/releases/download/261223-08/TVBox_fish2018_261223-08_leanback-armeabi_v7a.apk"
   },
   "sizes": {
-    "armeabi_v7a": 117304460,
-    "arm64_v8a": 139489050
+    "arm64_v8a": 139505441,
+    "armeabi_v7a": 117320853
   },
   "sha256s": {
-    "armeabi_v7a": "9856d26bf691e57088e43dc7f672700121e414dd97cf2ef01823c180a5ee56ee",
-    "arm64_v8a": "7261032e1b1106ee17959084a72793eb262c1576edb6bd486b12a85d36b7be53"
+    "arm64_v8a": "e9683ca8c49b594ebbaa2992c472680121cf82c55c37d4a92966f16513d1e585",
+    "armeabi_v7a": "c7f2b670cb48877697cd68551e0a56fc4798adc94ee0efaa91752bd6c9817186"
   }
 }

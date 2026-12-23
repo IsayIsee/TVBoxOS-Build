@@ -1,3 +1,23 @@
+### WebHomeTV [webhtv_dev] - 更新于 2026-12-23 09:10
+- **原始版本**: 5.6.0
+- **编译版本**: 261223-08-webhtv_dev
+- **提交哈希**: [830bde9](https://github.com/IsayIsee/webhtv/commit/830bde9773ce6c549f79ed30b8a8beeed2c56925)
+
+**详细日志/Changelog**:
+
+```
+26/12/23 Merge remote-tracking branch 'origin/main' into webhtv_dev
+26/12/23 fix(leanback): serialize Source ownership, prevent RecyclerSafe drops and harden PR #162 fixes (#162)
+26/12/22 Merge PR #162 by @yyyyy114514: RecyclerSafe, player/suggest race guards and speed boost
+26/12/22 Merge PR #164 by @yyyyy114514: startup configuration and verified JAR caching
+26/12/22 fix(startup): serialize active config writes, join initial loads and isolate refreshed spiders (#164)
+26/12/06 perf(startup): add MD5/CRC-verified JAR cache, schema-validated config generation, and exit lifecycle guards
+26/12/06 fix(leanback): prevent RecyclerView layout crashes, close player/suggest race windows, fix speed boost
+
+```
+
+---
+
 ### WebHomeTV [webhtv_dev] - 更新于 2026-12-07 05:07
 - **原始版本**: 5.6.0
 - **编译版本**: 261207-08-webhtv_dev
